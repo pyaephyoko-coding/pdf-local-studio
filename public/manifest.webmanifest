@@ -1,0 +1,27 @@
+{
+  "name": "PDF Local Studio",
+  "short_name": "PDF Studio",
+  "description": "100% offline local PDF editor with in-place text editing, annotations, signatures, and page management.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "./",
+      "name": "PDF Document",
+      "accept": {
+        "application/pdf": [".pdf"]
+      },
+      "launch_type": "single-client"
+    }
+  ]
+}
